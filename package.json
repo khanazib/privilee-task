@@ -1,0 +1,27 @@
+{
+  "name": "privilee-test-task",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "test:api": "playwright test tests/api/",
+    "test:ui-only": "playwright test tests/ui/",
+    "pw:report": "playwright show-report",
+    "pw:clean": "node -e \"require('fs').rmSync('playwright-report', { recursive: true, force: true }); require('fs').rmSync('test-results', { recursive: true, force: true });\"",
+    "allure:generate": "npx allure generate ./allure-results -o ./allure-report --clean",
+    "allure:open": "npx allure open ./allure-report",
+    "allure:clear": "node -e \"const fs=require('fs');['allure-results','allure-report'].forEach(d=>{try{fs.rmSync(d,{recursive:true});}catch(e){}})\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.2.3",
+    "allure-commandline": "^2.36.0",
+    "allure-playwright": "^3.4.5"
+  }
+}
