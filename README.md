@@ -1,4 +1,4 @@
-# Privilee QA Assessment – Test Automation
+# Playwright UI and API testing with CI/CD – Test Automation
 
 This repo has Playwright tests for the [Privilee map](https://staging-website.privilee.ae/map) and the [GoREST](https://gorest.co.in/) API. UI tests use a page object model; API tests use a small client in `api/GoRestClient.js`. CI runs the full suite on push/PR and uploads reports as artifacts.
 
